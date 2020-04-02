@@ -1,4 +1,4 @@
-A single instance of Solace PubSub+ Event Broker can support multiple Message VPNs. Appliances support upto 500 VPNs.
+Every configuration request will require you to point to the PubSub+ Broker, and also to the specific Message VPN within it. In a complex enterprise environment, a simpler alternative is to pre-configure the defaults while working on an instance of a Message VPN. 
 
 Config command stores the name of the default VPN, as well as the broker connection details in the configuration file, so that subsequent commands don't need to specify those.
 
@@ -23,6 +23,8 @@ Options:
   --help                  Show this message and exit.
 ```
 
-Note that all the other _SPLUS_ commands support these options, so you can override the vpn, url etc using these options.
+Note that all the other _SPLUS_ commands support these options, so you can override the Message VPN, Broker URL etc using these options.
+
+The current SDK version uses username/password to connect to the broker.
 
 
