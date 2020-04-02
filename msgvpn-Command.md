@@ -25,3 +25,14 @@ splus msgvpn create vpn1
 
 Execute [splus msgvpn create --help](https://github.com/pankajsa/splus/wiki/options---msgvpn-create) to see a help page with all the possible options
 
+
+### VPN Created with maximum 100 MB of message spool and but keeping it disabled
+```
+ --max-spool INTEGER             Maximum message spool usage, in megabytes
+                                  (MB)  [default: 0]
+ --enable / --no-enable          Enable or disable the Message VPN  [default:
+                                  True]
+```
+```
+splus msgvpn create vpn2 --max-spool 100 --no-enable
+```
