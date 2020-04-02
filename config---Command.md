@@ -5,7 +5,7 @@ Config command stores the name of the default VPN, as well as the broker connect
 The configuration is stored in _~/.splus.cfg_
 
 ```
-splus % ./splus config --help
+% ./splus config --help
 Usage: splus config [OPTIONS]
 
   Configure the defaults for the SDK. These defaults will be used for all
@@ -13,9 +13,10 @@ Usage: splus config [OPTIONS]
   options
 
 Options:
-  --broker-url TEXT       [default: http://localhost:8080]
-  --broker-username TEXT  [required]
-  --broker-password TEXT  [required]
+  --broker-url TEXT       Management URL for the Solace PubSub+ Broker
+                          [default: http://localhost:8080]
+  --broker-username TEXT  Administrative username  [required]
+  --broker-password TEXT  Password for the username  [required]
   --default-vpn TEXT      Name of the Message VPN that will be used for all
                           subsequent commands, unless its over-ridden by "--
                           default-vpn" in the other commands  [default:
