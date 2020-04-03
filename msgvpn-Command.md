@@ -46,7 +46,7 @@ Usage: splus msgvpn update [OPTIONS] NAME
   Update an existing Message VPN
 
 ``` 
- Click here to see all the options available.
+ Click [here](https://github.com/pankajsa/splus/wiki/options-msgvpn-update) to see all the options available.
 
 ### Update Message VPN to enable JNDI
 ```
