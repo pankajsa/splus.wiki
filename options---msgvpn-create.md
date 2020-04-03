@@ -325,8 +325,6 @@ Options:
                                   Enable or disable the allowing of TLS SMF
                                   clients to downgrade their connections to
                                   plain-text connections  [default: True]
-  --default-vpn TEXT              Name of the MsgVPN (default from config
-                                  file)
   --broker-url TEXT               MsgVPN URL (default from config file
   --broker-username TEXT          Admin username (default from config file)
   --broker-password TEXT          Admin password (default from config file)
