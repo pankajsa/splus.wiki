@@ -1,4 +1,5 @@
-Solace PubSub SDK (**_splus_**) is an SDK kit that allows the management of Solace PubSub+ Brokers. Along with the CLI available within the broker, SEMP APIs, Web Admin and SolAdmin this is one more way of administrating the broker.
+# Solace PubSub+ SDK
+Solace PubSub+ SDK (**_splus_**) is an SDK kit that allows the management of Solace PubSub+ Brokers. Along with the CLI available within the broker, SEMP APIs, Web Admin and SolAdmin this is one more way of administrating the broker.
 
 While there are already so many ways of managing the broker, the motivation for this project is
 
