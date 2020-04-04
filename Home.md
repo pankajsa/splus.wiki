@@ -15,3 +15,4 @@ While there are already so many ways of managing the broker, the motivation for 
 
 * [config - Configure defaults for the SDK ](https://github.com/pankajsa/splus/wiki/CONFIG-Command) 
 * [msgvpn - Manage the Message VPNs](https://github.com/pankajsa/splus/wiki/msgvpn-Command)
+* [queue - Manage the queues in a VPN](https://github.com/pankajsa/splus/wiki/queue-Command)
