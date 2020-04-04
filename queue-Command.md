@@ -111,7 +111,7 @@ splus queue update <qname> --option1 --option2
 splus queue update --help 
 
 ```
-The options for the update are the same as those that are available during create.
+The options for the update are the same as those that are available during [create](https://github.com/pankajsa/splus/wiki/options-queue).
 
 ### Update a queue to make it exclusive and disable egress
 ```
