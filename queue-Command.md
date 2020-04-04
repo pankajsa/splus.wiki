@@ -1,4 +1,4 @@
-# Manage Queues in a Message VPN, configured as default
+# Manage Queues in a Message VPN
 ```
 % splus queue --help
 Usage: splus queue [OPTIONS] COMMAND [ARGS]...
@@ -88,7 +88,6 @@ Options:
                                   Respect the time-to-live (TTL) for messages
                                   and expired messages are discarded or moved
                                   to the DMQ  [default: True]
-  -v, --verbose                   Level of verbosity
   --default-vpn TEXT              Name of the MsgVPN (default from config
                                   file)
   --broker-url TEXT               MsgVPN URL (default from config file
@@ -96,4 +95,48 @@ Options:
   --broker-password TEXT          Admin password (default from config file)
   --help                          Show this message and exit.
 ```
+> If you have used *splus conf command earlier, the connection parameters and the default VPN is stored as the default. These can be overridden using _broker-url, broker-username and broker-password_ options. Most of the commands will fail if the connections is neither pre-configured nor passed on the command line
 
+### Create a new queue with reasonable defaults
+Simplest way to create a queue is:
+```
+ splus queue create myqname1
+```
+
+## Update a queue
+A queue has several properties that control its behavior. You can update these properties using 
+```
+splus queue update <qname> --option1 --option2
+
+splus queue update --help 
+
+```
+The options for the update are the same as those that are available during create.
+
+### Update a queue to make it exclusive and disable egress
+```
+splus queue update myqname1 --exclusive --no-egress
+```
+
+## List all the queues in the VPN
+```
+splus queue list --help
+
+splus queue list
+```
+
+## Display the properties of a specific queue in the VPN
+```
+splus queue show --help
+
+splus queue show myqname1
+```
+
+## Remove a queue
+```
+splus queue remove --help
+
+splus queue remove myqname
+```
+
+> @TODO subscription command
