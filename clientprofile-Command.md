@@ -28,4 +28,4 @@ You can create a new client-profile for the VPN with reasonable defaults using t
 
 ```
 
-Click here to see the various options available while creating a new client-profile
+Click [here](https://github.com/pankajsa/splus/wiki/options-clientprofile) to see the various options available while creating a new client-profile
