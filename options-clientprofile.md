@@ -124,7 +124,7 @@ Options:
 
 # Update Client Profile
 ```
-% python splus clientprofile update --help
+% splus clientprofile update --help
 Usage: splus clientprofile update [OPTIONS] NAME
 
   Update an existing client profile
