@@ -17,3 +17,4 @@ While there are already so many ways of managing the broker, the motivation for 
 * [msgvpn - Manage the Message VPNs](https://github.com/pankajsa/splus/wiki/msgvpn-Command)
 * [queue - Manage the queues in a VPN](https://github.com/pankajsa/splus/wiki/queue-Command)
 * [aclprofile - Manage the ACL Profiles in a VPN](https://github.com/pankajsa/splus/wiki/aclprofile-Command)
+* [clientprofile - Manage Client Profiles in a VPN](https://github.com/pankajsa/splus/wiki/clientprofile-Command)
