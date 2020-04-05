@@ -1,4 +1,4 @@
-# Client-Profile Management
+# Manage Client-Profile in a VPN
 
 ```
 % splus clientprofile --help                           
@@ -17,3 +17,15 @@ Commands:
   update  Update a existing client profile
 
 ```
+
+## Create a new client-profile
+You can create a new client-profile for the VPN with reasonable defaults using the following
+```
+% splus clientprofile create --help
+
+% splus.py clientprofile create cp1
+
+
+```
+
+Click here to see the various options available while creating a new client-profile
