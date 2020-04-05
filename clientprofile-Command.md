@@ -37,4 +37,5 @@ Click [here](https://github.com/pankajsa/splus/wiki/options-clientprofile) to se
 % splus.py clientprofile update  cp1 --enable-eliding --eliding-delay 1
 
 ```
+Click [here](https://github.com/pankajsa/splus/wiki/options-clientprofile) to see the various options available while updating a client-profile
 
