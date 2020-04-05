@@ -29,3 +29,12 @@ You can create a new client-profile for the VPN with reasonable defaults using t
 ```
 
 Click [here](https://github.com/pankajsa/splus/wiki/options-clientprofile) to see the various options available while creating a new client-profile
+
+## Update an existing client-profile
+```
+% splus clientprofile update --help
+
+% splus.py clientprofile update  cp1 --enable-eliding --eliding-delay 1
+
+```
+
